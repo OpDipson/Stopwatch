@@ -1,2 +1,2 @@
 # Stopwatch
-Nothing fancy just a small project
+Nothing fancy just a small stopwatch  project
